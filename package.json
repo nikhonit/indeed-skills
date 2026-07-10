@@ -1,0 +1,29 @@
+{
+  "name": "indeed-skills",
+  "version": "1.0.0",
+  "description": "Agent skills for live Indeed job postings data via RolesAPI.com",
+  "homepage": "https://github.com/nikhonit/indeed-skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikhonit/indeed-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nikhonit/indeed-skills/issues"
+  },
+  "author": "RolesAPI",
+  "license": "MIT-0",
+  "keywords": [
+    "indeed",
+    "indeed-api",
+    "rolesapi",
+    "agent-skills",
+    "mcp",
+    "jobs-api",
+    "job-postings",
+    "job-search",
+    "salary",
+    "claude",
+    "openai",
+    "cursor"
+  ]
+}
