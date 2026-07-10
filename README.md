@@ -10,6 +10,21 @@ Free to start. [Grab a key](https://rolesapi.com/app/keys) (100 credits at signu
 
 Pure Python standard library. No dependencies. MIT-0 licensed.
 
+## Install
+
+```bash
+# OpenClaw (via ClawHub)
+npx clawhub@latest install indeed-full
+
+# Hermes Agent
+hermes skills install skills-sh/nikhonit/indeed-skills/skills/indeed-full
+
+# Generic agent skills (Claude Code, Cursor, Cline)
+npx skills add nikhonit/indeed-skills
+```
+
+Swap `indeed-full` for `indeed-search` or `indeed-salary` to install a focused variant.
+
 ## Skills in this repo
 
 | Skill | What it does | Credit cost |
