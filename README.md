@@ -4,6 +4,8 @@
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-green.svg)](https://www.python.org/)
 [![RolesAPI](https://img.shields.io/badge/API-rolesapi.com-orange.svg)](https://rolesapi.com)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nikhonit-indeed-skills-7ba37ae1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nikhonit-indeed-skills-7ba37ae1)
+
 **Agent skills for live Indeed job postings data.** Three drop-in skills that give Claude, ChatGPT, Cursor, or any custom agent loop a job postings API: search Indeed listings by keyword and location, fetch normalized role details, and look up salaries, descriptions, company info, and benefits over the [RolesAPI](https://rolesapi.com) REST API. If you have been looking for an Indeed API or an Indeed data API alternative that returns clean JSON, this is the fastest way to wire jobs data into an AI agent.
 
 Free to start. [Grab a key](https://rolesapi.com/app/keys) (100 credits at signup, no card required) and you are searching live job postings from your agent in under two minutes.
